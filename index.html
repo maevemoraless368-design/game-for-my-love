@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>game for my love</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button id="mus" aria-label="Musik">🎵</button>
+<audio id="au" loop preload="auto"></audio>
+
+<section class="scr on" id="s0"><div class="center">
+  <p style="margin:0 0 14px;font-weight:700;font-size:13px;letter-spacing:.08em;color:var(--pink-d)">game for my love ♥</p>
+  <h1 id="hi">Hi!</h1>
+  <p style="max-width:260px;font-size:14px;line-height:1.6">I made a few random games just for you.<br>Turn on the music first, okay? 🎶</p>
+  <button class="btn" id="go">Press To Play ♥</button>
+</div></section>
+
+<section class="scr" id="s1"><div class="pill" id="p1"></div><div class="hint">Tap to shoot the heart!</div><div id="st1"></div></section>
+
+<section class="scr" id="s2"><div class="pill" id="p2"></div><div class="center"><div id="grid2"></div></div></section>
+
+<section class="scr" id="s3"><div class="pill" id="p3"></div><div class="hint">Drag basket to catch hearts!</div><div id="st3"><div id="bask">🧺</div></div></section>
+
+<section class="scr" id="s4"><div class="wrap">
+  <div id="q"></div><div id="ws"></div></div></section>
+
+<section class="scr" id="s5"><div class="center"><div class="letter" id="let"></div></div></section>
+
+<div id="lose"><div class="box">
+  <div class="big">⏳</div>
+  <p>Time's up darling.<br>Don't worry, you still have my heart 💙</p>
+  <button class="btn" id="retry">Try again</button>
+</div></div>
+
+<div id="nxt"><div class="box">
+  <div class="big">💙</div>
+  <p>Let's move on to the next game, love</p>
+  <button class="btn" id="nextbtn">Next game</button>
+</div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
